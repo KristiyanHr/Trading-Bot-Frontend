@@ -1,3 +1,5 @@
+V1 Interview Project. Superseded by {NEW REPO COMING SOON}
+
 # Automated Crypto Trading Bot (Frontend)
 
 This project is the frontend dashboard for a simulated automated cryptocurrency trading bot. It's a full-stack application with a Java Spring Boot backend and this React frontend. This repository contains the frontend code.
